@@ -1,0 +1,14 @@
+node_modules/
+dist/
+config/config.json
+*.js.map
+*.d.ts
+.DS_Store
+.env
+*.log
+__pycache__/
+*.pyc
+.vscode/
+*.kicad_sch.lck
+*.kicad_pcb.lck
+.claude/settings.local.json
